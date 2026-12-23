@@ -3,6 +3,8 @@
 
 Written and maintained by Omer Moussaffi (mousomer@gmail.com). Published under GPL 3.0.
 
+[Video Compression Technical Report and errata](docs/research/reportOmer.md) · [Original PDF](docs/research/reportOmer.pdf) · 20 November 2010
+
 Data files are assumed to be headerless, so user should retain lists of sizes (cols/rows) for data files. 
 
 All wavelet transforms can be applied on any data size. Classical wavelet application is:
